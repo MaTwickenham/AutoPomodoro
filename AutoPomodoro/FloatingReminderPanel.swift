@@ -66,3 +66,4 @@ private struct VisualEffectBackground: NSViewRepresentable {
         view.state = .active
     }
 }
+
